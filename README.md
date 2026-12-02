@@ -7,9 +7,9 @@ Magnitude of allele frequency change is a primary measure of evolution within a 
 
 ## Input files:
 
-- all.csv.gz - Table containing haplotype-inferred allele frequencies of 2,908,317 SNPs. Columns one and two communicate location within the genome. The remaining columns contain frequencies estimated from pool-seq samples of *Drosophila melanogaster*. Each sample is a representative subset of larger population. Eighteen total populations are represented within the dataset, each sampled three times. Populations are divided into two treatments, greenhouse or outdoor. Five additional samples are present, and were taken from a shared outbred founder population, representing the shared genomic baseline.
+- **all.csv.gz** - Table containing haplotype-inferred allele frequencies of 2,908,317 SNPs. Columns one and two communicate location within the genome. The remaining columns contain frequencies estimated from pool-seq samples of *Drosophila melanogaster*. Each sample is a representative subset of larger population. Eighteen total populations are represented within the dataset, each sampled three times. Populations are divided into two treatments, greenhouse or outdoor. Five additional samples are present, and were taken from a shared outbred founder population, representing the shared genomic baseline.
 
-- GHE_meta.csv - Corresponding meta data for samples within allele frequency table. Each sample has a unique well_plate_ID which can be used to merge the two data tables.
+- **GHE_meta.csv** - Corresponding meta data for samples within allele frequency table. Each sample has a unique well plate ID which can be used to merge the two data tables.
 
 
 ## Prerequisites & Packages
@@ -22,13 +22,28 @@ This project requires the following R packages:
 
 
 ## Usage:
-This repository contains one R-script *------.R* which is primarily composed of functions which restructure the allele frequency table and app
-The first step of the script is to remove rare alleles (<5% frequency) from the data frame. This is done to ensure ------------------------. The rest of the code can be considered in four sections which are explained in more detail below: 
+This repository contains one R-script *------.R*. 
 
-make_timeseries - Function which makes mean allele frequencies within a given treatment at each timepoint and converts to long format. 
+The first few lines of code remove rare alleles (<5% frequency) from the allele frequency data frame. This is done to ensure ------------------------. 
 
-filter_timeseries - Function which removes SNPs which do not fluctuate by at least 4% from T1 to T3. 
+The rest of the code can be considered in four sections which are explained in more detail below: 
 
-leave-one-out for loop - 
+- **make_timeseries** - Function which calculates mean allele frequencies within a given treatment-timepoint combination and converts to long format. 
 
-plot_timeseries - 
+- **filter_timeseries** - Function which removes SNPs which do not fluctuate by at least 4% from T1 to T3. 
+
+- **leave-one-out for loop** - 
+
+- **plot_timeseries** -
+
+
+
+## Outputs:
+
+
+
+
+
+
+
+
