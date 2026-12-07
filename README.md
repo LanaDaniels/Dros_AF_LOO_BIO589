@@ -1,4 +1,4 @@
-# Parallelism of allele frequency fluctuations across *Drosophila melanogaster* populations.
+# Parallelism of allele frequency fluctuations across *Drosophila melanogaster* populations
 
 ## Project Overview
 
