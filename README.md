@@ -7,7 +7,7 @@ Magnitude of allele frequency change is a primary measure of evolution within a 
 
 ## Input files:
 
-- **AF_Example.csv.gz** - A subsetted table containing haplotype-inferred allele frequencies of XXX SNPs. Columns one and two communicate location within the genome. The remaining columns contain frequencies estimated from pool-seq samples of *Drosophila melanogaster*. Each sample can be referenced by a unique well plate ID (column names within this dataset), and is representative of a larger experimental population sampled at one of three timepoints. Eighteen total experimental populations are represented among the sample columns, each with three entries. Populations are divided into two treatments, greenhouse or outdoor, which corresponds to temperature conditions during the experiment (not especially relevant for this analysis). 
+- **AF_example.csv.gz** - A subsetted table containing haplotype-inferred allele frequencies of 5635 SNPs. Columns one and two communicate location within the genome. The remaining columns contain frequencies estimated from pool-seq samples of *Drosophila melanogaster*. Each sample can be referenced by a unique well plate ID (column names within this dataset), and is representative of a larger experimental population sampled at one of three timepoints. Eighteen total experimental populations are represented among the sample columns, each with three entries. Populations are divided into two treatments, greenhouse or outdoor, which corresponds to temperature conditions during the experiment (not especially relevant for this analysis). 
 
 - **meta_filtered.csv** - Corresponding meta data for samples within allele frequency table (columns used in this script are "Well_plate_ID", "Time.Point", treat, & Cage). The IDs listed in the well plate ID column are the same as those in the allele frequency table, and can be used to merge the data frames.
 
@@ -31,14 +31,17 @@ The rest of the code can be considered in four sections which are explained in m
 
 - **filter_timeseries** - Function which removes SNPs which do not fluctuate by at least 4% from T1 to T3. 
 
-- **leave-one-out for loop** - 
+- **leave-one-out for loop** - Function which loops over the eighteen experimental populations, excluding one in each iteration, and recreates the filtered time series. 
 
-- **---------------** -
+- **Visualization** - The number of sites retained after filtering in both the full runs and leave-one-out runs are summarized and plotted. 
 
 
 
 ## Outputs:
 
+- **AF_loo_results.rds** - The primary output of this script is a list of the completed leave-one-out data-frames. Within it should be eighteen time series identical in format to those resulting from the make_timeseries function. They should only contain sites which display fluctuations in allele frequency of at least 4%. The result of interest is the number of retained sites in each case of population exclusion.
+
+- **af_loo.png** - A plot summarizing the effects of population exclusion on the number of sites which show fluctuating allele frequencies. 
 
 
 
