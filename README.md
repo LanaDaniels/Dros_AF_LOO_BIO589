@@ -43,6 +43,7 @@ The rest of the code can be considered in four sections which are explained in m
 
 - **af_loo.png** - A plot summarizing the effects of population exclusion on the number of sites which show fluctuating allele frequencies. 
 
+![Expected figure output](af_loo.png)
 
 
 
