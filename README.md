@@ -7,7 +7,12 @@ Magnitude of allele frequency change is a primary measure of evolution within a 
 
 ## Input files:
 
-- **all.csv.gz** - Table containing haplotype-inferred allele frequencies of 2,908,317 SNPs. Columns one and two communicate location within the genome. The remaining columns contain frequencies estimated from pool-seq samples of *Drosophila melanogaster*. Each sample is a representative subset of larger population. Eighteen total populations are represented within the dataset, each sampled three times. Populations are divided into two treatments, greenhouse or outdoor. Five additional samples are present, and were taken from a shared outbred founder population, representing the shared genomic baseline.
+- **all.csv.gz** - Table containing haplotype-inferred allele frequencies of 2,908,317 SNPs. Columns one and two communicate location within the genome. The remaining columns contain frequencies estimated from pool-seq samples of *Drosophila melanogaster*. Each sample can be referenced by a unique well plate ID (column names within this dataset), and is representative of a larger experimental population sampled at one of three timepoints. Eighteen experimental populations are represented among the sample columns 
+-
+-
+-
+-
+- Each sample is a representative subset of larger population. Eighteen total populations are represented within the dataset, each sampled three times. Populations are divided into two treatments, greenhouse or outdoor. Five additional samples are present, and were taken from a shared outbred founder population, representing the shared genomic baseline.
 
 - **GHE_meta.csv** - Corresponding meta data for samples within allele frequency table. Each sample has a unique well plate ID which can be used to merge the two data tables.
 
