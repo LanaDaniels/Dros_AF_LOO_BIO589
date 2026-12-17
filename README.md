@@ -14,7 +14,7 @@ This script is amendable to allele frequency datasets with repeated pool-seq sam
 
 - **meta_filtered.csv** - Corresponding meta data for samples within allele frequency table (columns used in this script are "Well_plate_ID", "Time.Point", treat, & Cage). The IDs listed in the well plate ID column are the same as those in the allele frequency table, and can be used to merge the data frames.
 
-  * If substituting alternative dataset: (i) one columns should contain a unique ID for each sample, which maps to the column names in your allele frequency table (ii) one column should identify        sampling timepoint for each row (iii) one column should identify treatment (if necessary) (iv) one column should identify population number for each row. 
+  * If substituting alternative dataset: (i) one column should contain a unique ID for each sample, which maps to the column names in your allele frequency table (ii) one column should identify        sampling timepoint for each row (iii) one column should identify treatment (if necessary) (iv) one column should identify population number for each row. 
 
 
 ## Prerequisites & Packages
@@ -49,7 +49,7 @@ The rest of the code can be considered in four sections which are explained in m
 - **af_loo.png** - A plot summarizing the effects of population exclusion on the number of sites which show fluctuating allele frequencies. 
 
 ![Expected figure output](af_loo.png)
-
+* Number of variants robust to individual replicate exclusion compared to full run (ALL). *
 
 
 
